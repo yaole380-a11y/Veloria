@@ -1,6 +1,6 @@
-﻿# 把喜欢的角色带到轻译里
+# 把喜欢的角色带到轻译里
 
-[返回主页](README.md)　·　[下载轻译 3.6](https://github.com/yaole380-a11y/Veloria/releases/download/v3.6/Veloria-3.6-Windows-x64.zip)　·　[下载角色工坊](https://github.com/yaole380-a11y/Veloria/releases/download/v3.6/VeloriaMaker-1.0-Windows-x64.zip)
+[返回主页](README.md)　·　[下载轻译 3.7](https://github.com/yaole380-a11y/Veloria/releases/download/v3.7/Veloria-3.7-Windows-x64.zip)　·　[让 AI 帮我安装和添加角色](AI-START.md)
 
 <div align="center">
   <img src="media/fox-1.gif" width="145" alt="小橘读书时抬头挥爪">
@@ -8,13 +8,19 @@
   <img src="media/fox-3.gif" width="145" alt="小橘捧起一颗星星">
 </div>
 
+## 选适合你的方式
+
+- **只想选已有角色**　打开托盘 →「随机角色」→「只看一位」，点喜欢的头像。
+- **想让 AI 帮忙**　把[引导说明](AI-START.md)发给 AI。先用离线示例确认能翻译，再告诉它角色名字。
+- **已有角色包**　按下面的步骤导入，无需绘图或使用 AI。
+
 ## 先用小橘试一次
 
 **收到朋友发来的 `.veloria` 文件，直接从第 2 步开始。** 只想用现成角色，装好轻译就够了。
 
-1. 解压轻译 3.6，双击 `Veloria.exe`。打开解压后的「示例角色」文件夹，找到 `Veloria-小橘.veloria`。也可[单独下载小橘](https://github.com/yaole380-a11y/Veloria/releases/download/v3.6/Veloria-Mikan.veloria)。
+1. 解压轻译 3.7，双击 `Veloria.exe`。打开解压后的「示例角色」文件夹，找到 `Veloria-小橘.veloria`。也可[单独下载小橘](https://github.com/yaole380-a11y/Veloria/releases/download/v3.6/Veloria-Mikan.veloria)。
 2. 点 Windows 右下角的轻译头像，找不到就点 ∧ 展开隐藏图标。点 **导入角色包**，选中该文件，点「打开」。不用解压角色包，也不用找安装目录。
-3. 轻译会选中新角色。点「人物动作」里的小橘头像，查看三个动作。点「试译示例」看看它在翻译时的样子。
+3. 轻译会选中新角色。在「人物动作」里点小橘右侧的箭头，可以逐个点播三个动作。点「试译示例」看看它在翻译时的样子。
 
 <div align="center">
   <img src="media/pack-home.png" width="40%" alt="托盘主面板，中下方有导入角色包按钮">
@@ -25,7 +31,7 @@
 
 ## 自己做一位新伙伴
 
-[下载角色工坊 ZIP](https://github.com/yaole380-a11y/Veloria/releases/download/v3.6/VeloriaMaker-1.0-Windows-x64.zip)，解压后双击 `VeloriaMaker.exe`。Windows x64 下无需安装 Python 或配置密钥。第一次建议用包里的 `Mikan.png` 练手，直接跳到第二步。
+在轻译 3.7 完整包中打开「角色工坊」文件夹，双击 `VeloriaMaker.exe`。Windows x64 下无需安装 Python 或配置密钥。第一次建议用包里的 `Mikan.png` 练手，直接跳到第二步。
 
 ### 1　让 AI 画出三段不同的动作
 
@@ -69,7 +75,7 @@
 
 | 现象 | 可以这样处理 |
 | --- | --- |
-| 找不到「导入角色包」 | 退出旧版托盘程序，解压并启动 3.6 或更新版本。 |
+| 找不到「导入角色包」 | 退出旧版托盘程序，解压并启动 3.7 完整版。 |
 | 图片提示压线、空白或比例不对 | 看看是否每排都正好 6 格。请 AI 固定三行六列并加大留白，保留整张图。建议 1800 × 900，最小 600 × 300，最大宽 6144、高 3200，文件小于 32 MB。 |
 | 背景带灰白棋盘格或白边 | 优先导出真正透明的 PNG。工坊只尝试移除与外部相连的近白色，无法恢复已经裁掉的内容。 |
 | 人物在跳动，动作像幻灯片 | 让 AI 保持镜头和人物大小不变，减少相邻格的动作幅度。工坊按原画播放，不会替你补画缺失动作。 |
