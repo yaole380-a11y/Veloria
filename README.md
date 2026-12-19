@@ -2,7 +2,7 @@
 
 # Veloria · 轻译
 
-**在原文旁边读译文。** 在 Word、PDF 或网页里选中英文，点一下头像，中文译文就会出现在手边。
+**在原文旁边读译文。** 在 Word、PDF 或网页中划选英文，点击头像，即可查看中文译文。
 
 [**下载 Windows x64 便携版 · 3.4**](https://github.com/yaole380-a11y/Veloria/releases/download/v3.4/Veloria-3.4-Windows-x64.zip)　·　[版本说明](https://github.com/yaole380-a11y/Veloria/releases/latest)　·　[反馈问题](https://github.com/yaole380-a11y/Veloria/issues)
 
@@ -16,7 +16,7 @@
 
 1. **下载并解压**　下载上方约 295 MiB 的 `Veloria-3.4-Windows-x64.zip`，将整个压缩包解压到可写文件夹。请保留 `engine`、`src` 和术语表。无需另装 Python，也无需安装 Word 或浏览器插件。
 2. **启动轻译**　双击 `Veloria.exe`。在 Windows 任务栏右下角找到粉色头像，若没看到，点向上箭头展开隐藏图标。点头像打开托盘面板，选「试译示例」即可体验。
-3. **划选一段英文**　松开鼠标，左击选区旁的小头像。译文会逐段显示。想留着译文继续看文档，点图钉或按 <kbd>Ctrl</kbd> + <kbd>P</kbd>。
+3. **划选一段英文**　左击选区旁的小头像，译文会逐段显示。点图钉或按 <kbd>Ctrl + P</kbd> 保留浮窗。
 
 > [!IMPORTANT]
 > 首次启动默认使用 **B 站在线**。点击翻译后，待译文字会发送给 B 站 Index-Translate。阅读私密文档前，请在托盘选择 **本机离线**，也可在点击翻译前右击选区旁的小头像切换。离线模式使用随包提供的 OPUS-MT 模型。
@@ -24,9 +24,9 @@
 ## 把浮窗留在手边
 
 <div align="center">
-  <img src="media/tray.png" width="40%" alt="轻译托盘面板，包含在线与离线切换、剪贴板翻译和阅读设置">
+  <img src="media/tray.png" width="46%" alt="轻译托盘面板，包含在线与离线切换、剪贴板翻译和阅读设置">
   &nbsp;&nbsp;
-  <img src="media/characters.png" width="40%" alt="随机角色面板，可多选轮换或只看一位">
+  <img src="media/characters.png" width="35%" alt="随机角色面板，可多选轮换或只看一位">
 </div>
 
 | 阅读时想做什么 | 操作 |
