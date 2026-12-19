@@ -1,10 +1,10 @@
-<div align="center">
+﻿<div align="center">
 
 # Veloria · 轻译
 
 **在原文旁边读译文。** 在 Word、PDF 或网页中划选英文，点击头像，即可查看中文译文。
 
-[**下载 Windows x64 便携版 · 3.4**](https://github.com/yaole380-a11y/Veloria/releases/download/v3.4/Veloria-3.4-Windows-x64.zip)　·　[版本说明](https://github.com/yaole380-a11y/Veloria/releases/latest)　·　[反馈问题](https://github.com/yaole380-a11y/Veloria/issues)
+[**下载 Windows x64 便携版 · 3.6**](https://github.com/yaole380-a11y/Veloria/releases/download/v3.6/Veloria-3.6-Windows-x64.zip)　·　[版本说明](https://github.com/yaole380-a11y/Veloria/releases/latest)　·　[反馈问题](https://github.com/yaole380-a11y/Veloria/issues)
 
 <img src="media/translate.png" width="540" alt="轻译在线翻译浮窗，展示图书馆借阅说明的中文译文和丰川祥子插画">
 
@@ -12,9 +12,11 @@
 
 </div>
 
+**[添加新角色](CHARACTERS.md)**　·　[下载独立角色工坊](https://github.com/yaole380-a11y/Veloria/releases/download/v3.6/VeloriaMaker-1.0-Windows-x64.zip)　·　[试用小橘角色包](https://github.com/yaole380-a11y/Veloria/releases/download/v3.6/Veloria-Mikan.veloria)
+
 ## 第一次使用
 
-1. **下载并解压**　下载上方约 295 MiB 的 `Veloria-3.4-Windows-x64.zip`，将整个压缩包解压到可写文件夹。请保留 `engine`、`src` 和术语表。无需另装 Python，也无需安装 Word 或浏览器插件。
+1. **下载并解压**　下载上方约 295 MiB 的 `Veloria-3.6-Windows-x64.zip`，将整个压缩包解压到可写文件夹。请保留 `engine`、`src` 和术语表。无需另装 Python，也无需安装 Word 或浏览器插件。
 2. **启动轻译**　双击 `Veloria.exe`。在 Windows 任务栏右下角找到粉色头像，若没看到，点向上箭头展开隐藏图标。点头像打开托盘面板，选「试译示例」即可体验。
 3. **划选一段英文**　左击选区旁的小头像，译文会逐段显示。点图钉或按 <kbd>Ctrl + P</kbd> 保留浮窗。
 
@@ -49,6 +51,20 @@
 在托盘的「随机角色」里选一位常驻，或让喜欢的角色轮流出现。内置 **15 位角色、90 张立绘和 45 段动作**。浮窗边框和底栏会随角色换色。
 
 这里的 GIF 循环演示。实际使用时，每次开始翻译只播放一次。单击人物换动作，按住 <kbd>Ctrl</kbd> 单击重播。喜欢安静阅读，可以在「人物动作」中关闭自动播放。
+
+## 添加自己的角色
+
+<div align="center">
+  <img src="media/fox-1.gif" width="145" alt="小橘挥爪">
+  <img src="media/fox-2.gif" width="145" alt="小橘打盹">
+  <img src="media/fox-3.gif" width="145" alt="小橘摘星">
+</div>
+
+**用现成角色**　点托盘头像 →「导入角色包」，选一个 `.veloria` 文件。3.6 便携包里的「示例角色」文件夹已附小橘，导入后下次翻译就能看到它。点「随机角色」可重新选择多位伙伴。
+
+**自己做角色**　打开独立的角色工坊，把一张三行六列的连续动作图拖进去，预览后点一次就能得到角色包和三个 GIF。合成在本机完成。工坊中有可复制的 AI 画图提示词，下载包也附有示例图。
+
+[查看图文教程和提示词 →](CHARACTERS.md)
 
 ## 常见问题
 
